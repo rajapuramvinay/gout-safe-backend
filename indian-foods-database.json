@@ -1,0 +1,550 @@
+{
+  "foods": [
+    {
+      "name": "Paneer (Indian Cottage Cheese)",
+      "category": "Dairy & Indian",
+      "riskLevel": "safe",
+      "purineContent": 15,
+      "goutImpactScore": -2,
+      "description": "Fresh Indian cottage cheese, a staple protein in vegetarian Indian cuisine",
+      "whyItTriggersGout": "Paneer is very low in purines and high in protein. Dairy products are generally beneficial for gout management as they may help lower uric acid levels.",
+      "servingGuidelines": "Safe to consume regularly. A typical serving of 100g (about 4 cubes) can be eaten daily without concerns.",
+      "nutritionalInfo": {
+        "calories": 265,
+        "protein": 18.3
+      }
+    },
+    {
+      "name": "Dal (Lentils - Moong)",
+      "category": "Legumes & Indian",
+      "riskLevel": "safe",
+      "purineContent": 75,
+      "goutImpactScore": 1,
+      "description": "Yellow split mung beans, commonly used in Indian dal preparations",
+      "whyItTriggersGout": "Moong dal is relatively low in purines compared to other legumes and is well-tolerated by most people with gout.",
+      "servingGuidelines": "Safe for daily consumption. One cup of cooked dal is appropriate. Best prepared without heavy oils or excessive spices.",
+      "nutritionalInfo": {
+        "calories": 347,
+        "protein": 24.0
+      }
+    },
+    {
+      "name": "Dal (Lentils - Masoor)",
+      "category": "Legumes & Indian",
+      "riskLevel": "caution",
+      "purineContent": 127,
+      "goutImpactScore": 3,
+      "description": "Red lentils, popular in North Indian cuisine",
+      "whyItTriggersGout": "Masoor dal contains moderate levels of purines. While nutritious, it should be consumed in moderation by those managing gout.",
+      "servingGuidelines": "Limit to 1/2 to 3/4 cup of cooked dal, 3-4 times per week. Avoid during acute gout attacks.",
+      "nutritionalInfo": {
+        "calories": 352,
+        "protein": 25.8
+      }
+    },
+    {
+      "name": "Chana Dal (Bengal Gram)",
+      "category": "Legumes & Indian",
+      "riskLevel": "caution",
+      "purineContent": 152,
+      "goutImpactScore": 4,
+      "description": "Split chickpeas, commonly used in Indian cooking",
+      "whyItTriggersGout": "Chana dal has moderate to high purine content. It's nutritious but should be limited for gout management.",
+      "servingGuidelines": "Consume 1/2 cup cooked, maximum 2-3 times per week. Monitor for symptoms after consumption.",
+      "nutritionalInfo": {
+        "calories": 364,
+        "protein": 22.0
+      }
+    },
+    {
+      "name": "Rajma (Kidney Beans)",
+      "category": "Legumes & Indian",
+      "riskLevel": "caution",
+      "purineContent": 145,
+      "goutImpactScore": 4,
+      "description": "Red kidney beans, popular in North Indian Rajma curry",
+      "whyItTriggersGout": "Kidney beans contain moderate purines. While high in fiber and protein, they should be eaten in controlled portions.",
+      "servingGuidelines": "Limit to 1/2 cup cooked beans, 2-3 times weekly. Prepare with minimal oil and avoid during flare-ups.",
+      "nutritionalInfo": {
+        "calories": 333,
+        "protein": 22.5
+      }
+    },
+    {
+      "name": "Basmati Rice",
+      "category": "Grains & Indian",
+      "riskLevel": "safe",
+      "purineContent": 8,
+      "goutImpactScore": -1,
+      "description": "Long-grain aromatic rice, staple of Indian cuisine",
+      "whyItTriggersGout": "Basmati rice is very low in purines and is an excellent carbohydrate choice for people with gout.",
+      "servingGuidelines": "Can be consumed freely as part of daily meals. 1-2 cups of cooked rice per meal is appropriate.",
+      "nutritionalInfo": {
+        "calories": 349,
+        "protein": 7.5
+      }
+    },
+    {
+      "name": "Roti (Whole Wheat Flatbread)",
+      "category": "Grains & Indian",
+      "riskLevel": "safe",
+      "purineContent": 12,
+      "goutImpactScore": -1,
+      "description": "Traditional Indian whole wheat flatbread",
+      "whyItTriggersGout": "Whole wheat roti is very low in purines and provides healthy complex carbohydrates and fiber.",
+      "servingGuidelines": "Safe for daily consumption. 2-4 rotis per meal is typical and appropriate.",
+      "nutritionalInfo": {
+        "calories": 297,
+        "protein": 11.0
+      }
+    },
+    {
+      "name": "Dosa (Rice Crepe)",
+      "category": "Grains & Indian",
+      "riskLevel": "safe",
+      "purineContent": 10,
+      "goutImpactScore": -1,
+      "description": "South Indian fermented rice and lentil crepe",
+      "whyItTriggersGout": "Dosa is low in purines. The fermentation process may even help with digestion and is generally well-tolerated.",
+      "servingGuidelines": "Safe for regular consumption. 2-3 dosas can be eaten in a meal. Best with minimal oil.",
+      "nutritionalInfo": {
+        "calories": 168,
+        "protein": 3.9
+      }
+    },
+    {
+      "name": "Idli (Steamed Rice Cake)",
+      "category": "Grains & Indian",
+      "riskLevel": "safe",
+      "purineContent": 9,
+      "goutImpactScore": -2,
+      "description": "Soft steamed South Indian rice cakes",
+      "whyItTriggersGout": "Idli is extremely low in purines and fat-free. The steaming preparation makes it very healthy for gout management.",
+      "servingGuidelines": "Excellent choice for daily breakfast. 3-4 idlis can be consumed safely.",
+      "nutritionalInfo": {
+        "calories": 156,
+        "protein": 4.5
+      }
+    },
+    {
+      "name": "Aloo (Potato)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 16,
+      "goutImpactScore": -1,
+      "description": "Potatoes, extensively used in Indian curries and sabzis",
+      "whyItTriggersGout": "Potatoes are very low in purines and are safe for regular consumption. They provide complex carbohydrates.",
+      "servingGuidelines": "Can be eaten daily. However, preparation matters - prefer boiled or roasted over deep-fried preparations.",
+      "nutritionalInfo": {
+        "calories": 77,
+        "protein": 2.0
+      }
+    },
+    {
+      "name": "Gobi (Cauliflower)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 51,
+      "goutImpactScore": 0,
+      "description": "Cauliflower, popular in Aloo Gobi and other Indian dishes",
+      "whyItTriggersGout": "Although cauliflower contains moderate purines for a vegetable, studies show plant-based purines don't significantly increase gout risk.",
+      "servingGuidelines": "Safe for regular consumption. 1-2 cups of cooked cauliflower can be included in daily meals.",
+      "nutritionalInfo": {
+        "calories": 25,
+        "protein": 1.9
+      }
+    },
+    {
+      "name": "Palak (Spinach)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 57,
+      "goutImpactScore": 0,
+      "description": "Spinach, used in Palak Paneer and other Indian dishes",
+      "whyItTriggersGout": "While spinach contains purines, plant purines don't increase gout risk like meat purines do. Rich in nutrients.",
+      "servingGuidelines": "Safe for regular consumption. 1-2 cups of cooked palak is beneficial and can be eaten frequently.",
+      "nutritionalInfo": {
+        "calories": 23,
+        "protein": 2.9
+      }
+    },
+    {
+      "name": "Bhindi (Okra/Lady Finger)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 25,
+      "goutImpactScore": -1,
+      "description": "Okra, commonly prepared as Bhindi Masala",
+      "whyItTriggersGout": "Bhindi is low in purines and high in fiber. It's an excellent vegetable choice for gout management.",
+      "servingGuidelines": "Can be consumed freely. 1-2 cups of cooked bhindi can be part of regular meals.",
+      "nutritionalInfo": {
+        "calories": 33,
+        "protein": 1.9
+      }
+    },
+    {
+      "name": "Baingan (Eggplant/Brinjal)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 21,
+      "goutImpactScore": -1,
+      "description": "Eggplant, used in Baingan Bharta and other dishes",
+      "whyItTriggersGout": "Eggplant is very low in purines and calories. It's a healthy vegetable that can be consumed regularly.",
+      "servingGuidelines": "Safe for daily consumption. However, avoid oil-heavy preparations like deep-fried Baingan.",
+      "nutritionalInfo": {
+        "calories": 25,
+        "protein": 1.0
+      }
+    },
+    {
+      "name": "Karela (Bitter Gourd)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 18,
+      "goutImpactScore": -2,
+      "description": "Bitter melon, known for blood sugar benefits",
+      "whyItTriggersGout": "Karela is very low in purines and has anti-inflammatory properties that may help with gout. Also beneficial for diabetes management.",
+      "servingGuidelines": "Excellent choice for regular consumption. 1/2 to 1 cup of cooked karela can be eaten frequently.",
+      "nutritionalInfo": {
+        "calories": 17,
+        "protein": 1.0
+      }
+    },
+    {
+      "name": "Gajar (Carrot)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 13,
+      "goutImpactScore": -2,
+      "description": "Carrots, used in Indian salads, sabzis, and halwa",
+      "whyItTriggersGout": "Carrots are very low in purines and high in antioxidants. They're excellent for overall health and gout management.",
+      "servingGuidelines": "Can be consumed freely, raw or cooked. 1-2 cups daily is beneficial.",
+      "nutritionalInfo": {
+        "calories": 41,
+        "protein": 0.9
+      }
+    },
+    {
+      "name": "Lauki (Bottle Gourd)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 8,
+      "goutImpactScore": -2,
+      "description": "Bottle gourd, a light and nutritious Indian vegetable",
+      "whyItTriggersGout": "Lauki is extremely low in purines and calories. It's highly recommended for gout management and weight control.",
+      "servingGuidelines": "Excellent for daily consumption. Can be eaten liberally, 1-2 cups cooked.",
+      "nutritionalInfo": {
+        "calories": 14,
+        "protein": 0.6
+      }
+    },
+    {
+      "name": "Tinda (Indian Round Gourd)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 12,
+      "goutImpactScore": -1,
+      "description": "Apple gourd, a summer vegetable popular in North India",
+      "whyItTriggersGout": "Tinda is very low in purines and calories. It's a safe vegetable choice for people with gout.",
+      "servingGuidelines": "Safe for regular consumption. 1-2 cups of cooked tinda can be included in meals.",
+      "nutritionalInfo": {
+        "calories": 21,
+        "protein": 1.4
+      }
+    },
+    {
+      "name": "Methi (Fenugreek Leaves)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 44,
+      "goutImpactScore": -1,
+      "description": "Fenugreek leaves, used in Methi Paratha and sabzis",
+      "whyItTriggersGout": "Methi has moderate purines but is rich in anti-inflammatory compounds. May actually help with gout symptoms and diabetes.",
+      "servingGuidelines": "Safe for regular use. 1/2 to 1 cup of cooked methi can be consumed frequently.",
+      "nutritionalInfo": {
+        "calories": 49,
+        "protein": 4.4
+      }
+    },
+    {
+      "name": "Gobhi (Cabbage)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 38,
+      "goutImpactScore": -1,
+      "description": "Cabbage, used in various Indian preparations",
+      "whyItTriggersGout": "Cabbage is low in purines and high in fiber. It's a healthy vegetable that supports digestive health.",
+      "servingGuidelines": "Can be consumed daily. 1-2 cups of cooked or raw cabbage is beneficial.",
+      "nutritionalInfo": {
+        "calories": 25,
+        "protein": 1.3
+      }
+    },
+    {
+      "name": "Dahi (Yogurt)",
+      "category": "Dairy & Indian",
+      "riskLevel": "safe",
+      "purineContent": 17,
+      "goutImpactScore": -2,
+      "description": "Fresh yogurt, a staple in Indian meals and raitas",
+      "whyItTriggersGout": "Yogurt is very low in purines and may help lower uric acid levels. Probiotics support gut health.",
+      "servingGuidelines": "Excellent for daily consumption. 1-2 cups of fresh dahi can be included in meals. Prefer low-fat versions.",
+      "nutritionalInfo": {
+        "calories": 61,
+        "protein": 3.5
+      }
+    },
+    {
+      "name": "Ghee (Clarified Butter)",
+      "category": "Fats & Indian",
+      "riskLevel": "safe",
+      "purineContent": 0,
+      "goutImpactScore": 0,
+      "description": "Clarified butter, commonly used in Indian cooking",
+      "whyItTriggersGout": "Ghee contains no purines. However, it's high in saturated fats, so moderation is key for overall health.",
+      "servingGuidelines": "Use sparingly. 1-2 teaspoons per day is sufficient for flavor. Don't overuse due to high calories.",
+      "nutritionalInfo": {
+        "calories": 900,
+        "protein": 0.0
+      }
+    },
+    {
+      "name": "Chicken Curry (Boneless)",
+      "category": "Poultry & Indian",
+      "riskLevel": "caution",
+      "purineContent": 175,
+      "goutImpactScore": 5,
+      "description": "Boneless chicken prepared in Indian curry style",
+      "whyItTriggersGout": "Chicken has moderate to high purine content. While lower than organ meats, it should still be limited.",
+      "servingGuidelines": "Limit to 100-150g (about 4-5 oz) per serving, 2-3 times per week. Remove skin to reduce purines.",
+      "nutritionalInfo": {
+        "calories": 239,
+        "protein": 27.0
+      }
+    },
+    {
+      "name": "Mutton (Goat Meat)",
+      "category": "Meat & Indian",
+      "riskLevel": "avoid",
+      "purineContent": 182,
+      "goutImpactScore": 7,
+      "description": "Goat meat, popular in Indian mutton curry",
+      "whyItTriggersGout": "Mutton is high in purines and can trigger gout attacks. Red meat consumption should be minimized.",
+      "servingGuidelines": "Minimize consumption. If eating, limit to 75-100g (3-4 oz) and have only occasionally, maybe once every 2 weeks.",
+      "nutritionalInfo": {
+        "calories": 234,
+        "protein": 27.0
+      }
+    },
+    {
+      "name": "Fish Curry (Rohu/Catla)",
+      "category": "Seafood & Indian",
+      "riskLevel": "caution",
+      "purineContent": 158,
+      "goutImpactScore": 4,
+      "description": "Freshwater fish curry, popular in Bengali and South Indian cuisine",
+      "whyItTriggersGout": "Freshwater fish like Rohu contain moderate purines. They're healthier than some seafood options but should still be limited.",
+      "servingGuidelines": "Limit to 100-150g (4-5 oz) per serving, 1-2 times per week. Avoid during acute gout attacks.",
+      "nutritionalInfo": {
+        "calories": 97,
+        "protein": 16.6
+      }
+    },
+    {
+      "name": "Samosa (Vegetable)",
+      "category": "Snacks & Indian",
+      "riskLevel": "caution",
+      "purineContent": 35,
+      "goutImpactScore": 2,
+      "description": "Deep-fried pastry with potato and pea filling",
+      "whyItTriggersGout": "While vegetables are low in purines, the deep-fried nature and refined flour can contribute to weight gain and inflammation.",
+      "servingGuidelines": "Limit to 1-2 samosas occasionally. The high fat and calorie content can worsen gout indirectly through weight gain.",
+      "nutritionalInfo": {
+        "calories": 262,
+        "protein": 5.3
+      }
+    },
+    {
+      "name": "Pakora (Mixed Vegetable Fritters)",
+      "category": "Snacks & Indian",
+      "riskLevel": "caution",
+      "purineContent": 42,
+      "goutImpactScore": 2,
+      "description": "Deep-fried vegetable fritters made with gram flour batter",
+      "whyItTriggersGout": "Vegetables are low in purines, but deep frying adds unhealthy fats that can contribute to inflammation and weight gain.",
+      "servingGuidelines": "Consume occasionally, 2-3 pieces at most. Better to bake or air-fry instead of deep-frying.",
+      "nutritionalInfo": {
+        "calories": 285,
+        "protein": 7.2
+      }
+    },
+    {
+      "name": "Chole (Chickpea Curry)",
+      "category": "Legumes & Indian",
+      "riskLevel": "caution",
+      "purineContent": 138,
+      "goutImpactScore": 4,
+      "description": "Spicy chickpea curry, popular North Indian dish",
+      "whyItTriggersGout": "Chickpeas contain moderate to high purines. While nutritious, portion control is important for gout management.",
+      "servingGuidelines": "Limit to 3/4 cup of cooked chole, 2-3 times per week. Avoid during flare-ups.",
+      "nutritionalInfo": {
+        "calories": 364,
+        "protein": 19.3
+      }
+    },
+    {
+      "name": "Raita (Cucumber Yogurt)",
+      "category": "Dairy & Indian",
+      "riskLevel": "safe",
+      "purineContent": 12,
+      "goutImpactScore": -2,
+      "description": "Cooling yogurt side dish with cucumber and spices",
+      "whyItTriggersGout": "Raita is very low in purines and contains probiotics from yogurt. The cucumber adds hydration and nutrients.",
+      "servingGuidelines": "Excellent for daily consumption. Can be eaten freely with meals. Helps with digestion.",
+      "nutritionalInfo": {
+        "calories": 54,
+        "protein": 2.8
+      }
+    },
+    {
+      "name": "Papad (Lentil Crackers)",
+      "category": "Snacks & Indian",
+      "riskLevel": "caution",
+      "purineContent": 95,
+      "goutImpactScore": 3,
+      "description": "Thin crispy crackers made from lentil flour",
+      "whyItTriggersGout": "Papad is made from lentils which contain moderate purines. The sodium content can also be high.",
+      "servingGuidelines": "Limit to 1-2 pieces occasionally. Roast instead of frying. Choose low-sodium varieties.",
+      "nutritionalInfo": {
+        "calories": 314,
+        "protein": 20.8
+      }
+    },
+    {
+      "name": "Nimbu Pani (Lemonade)",
+      "category": "Beverages & Indian",
+      "riskLevel": "safe",
+      "purineContent": 0,
+      "goutImpactScore": -2,
+      "description": "Fresh lemon water, a popular Indian summer drink",
+      "whyItTriggersGout": "Nimbu pani has no purines. Vitamin C from lemon may help lower uric acid. Excellent for hydration.",
+      "servingGuidelines": "Highly recommended for daily consumption. 2-3 glasses daily. Avoid adding excessive sugar.",
+      "nutritionalInfo": {
+        "calories": 25,
+        "protein": 0.0
+      }
+    },
+    {
+      "name": "Khichdi (Rice and Lentil Porridge)",
+      "category": "Grains & Indian",
+      "riskLevel": "safe",
+      "purineContent": 45,
+      "goutImpactScore": 0,
+      "description": "Comfort food made with rice and moong dal",
+      "whyItTriggersGout": "Khichdi uses moong dal which is lower in purines. Combined with rice, it's a balanced, easily digestible meal.",
+      "servingGuidelines": "Safe for daily consumption. 1-2 bowls can be eaten regularly. Excellent during illness or flare-ups.",
+      "nutritionalInfo": {
+        "calories": 168,
+        "protein": 6.2
+      }
+    },
+    {
+      "name": "Kadhi (Yogurt Curry)",
+      "category": "Dairy & Indian",
+      "riskLevel": "safe",
+      "purineContent": 22,
+      "goutImpactScore": -1,
+      "description": "Yogurt-based curry with gram flour dumplings",
+      "whyItTriggersGout": "Kadhi is primarily yogurt-based, which is low in purines. The probiotics are beneficial for gut health.",
+      "servingGuidelines": "Safe for regular consumption. 1-2 bowls can be included in meals frequently.",
+      "nutritionalInfo": {
+        "calories": 89,
+        "protein": 4.1
+      }
+    },
+    {
+      "name": "Upma (Semolina Porridge)",
+      "category": "Grains & Indian",
+      "riskLevel": "safe",
+      "purineContent": 18,
+      "goutImpactScore": -1,
+      "description": "South Indian breakfast dish made with semolina and vegetables",
+      "whyItTriggersGout": "Upma is low in purines when made with vegetables. It's a filling, healthy breakfast option.",
+      "servingGuidelines": "Safe for daily breakfast. 1-2 bowls can be consumed. Add vegetables for more nutrients.",
+      "nutritionalInfo": {
+        "calories": 146,
+        "protein": 3.8
+      }
+    },
+    {
+      "name": "Poha (Flattened Rice)",
+      "category": "Grains & Indian",
+      "riskLevel": "safe",
+      "purineContent": 11,
+      "goutImpactScore": -1,
+      "description": "Light breakfast made with beaten rice flakes",
+      "whyItTriggersGout": "Poha is very low in purines and easy to digest. It's an excellent breakfast choice.",
+      "servingGuidelines": "Safe for regular consumption. 1-2 bowls can be eaten for breakfast frequently.",
+      "nutritionalInfo": {
+        "calories": 110,
+        "protein": 1.6
+      }
+    },
+    {
+      "name": "Shrikhand (Sweetened Yogurt)",
+      "category": "Desserts & Indian",
+      "riskLevel": "safe",
+      "purineContent": 15,
+      "goutImpactScore": 1,
+      "description": "Sweet dessert made from strained yogurt",
+      "whyItTriggersGout": "Low in purines due to yogurt base. However, high in sugar which should be moderated for overall health.",
+      "servingGuidelines": "Can be consumed occasionally. Limit to 1/2 cup serving due to high sugar content.",
+      "nutritionalInfo": {
+        "calories": 178,
+        "protein": 4.5
+      }
+    },
+    {
+      "name": "Sabudana (Tapioca Pearls)",
+      "category": "Grains & Indian",
+      "riskLevel": "safe",
+      "purineContent": 5,
+      "goutImpactScore": -1,
+      "description": "Tapioca pearls used in Indian fasting dishes",
+      "whyItTriggersGout": "Sabudana is virtually purine-free. However, it's high in carbohydrates and low in protein.",
+      "servingGuidelines": "Safe to consume but provides mainly carbs. 1 cup cooked can be eaten, but pair with protein.",
+      "nutritionalInfo": {
+        "calories": 358,
+        "protein": 0.2
+      }
+    },
+    {
+      "name": "Phulka (Thin Flatbread)",
+      "category": "Grains & Indian",
+      "riskLevel": "safe",
+      "purineContent": 10,
+      "goutImpactScore": -2,
+      "description": "Lighter version of roti, puffed flatbread",
+      "whyItTriggersGout": "Very low in purines and fat. Phulka is one of the healthiest Indian bread options.",
+      "servingGuidelines": "Excellent for daily consumption. 3-4 phulkas per meal. Better than oil-laden parathas.",
+      "nutritionalInfo": {
+        "calories": 106,
+        "protein": 3.6
+      }
+    },
+    {
+      "name": "Mooli (Radish)",
+      "category": "Vegetables & Indian",
+      "riskLevel": "safe",
+      "purineContent": 22,
+      "goutImpactScore": -2,
+      "description": "White radish, used in Indian salads and parathas",
+      "whyItTriggersGout": "Mooli is low in purines and has natural diuretic properties that may help eliminate uric acid.",
+      "servingGuidelines": "Safe for regular consumption. 1 cup raw or cooked can be eaten daily. Excellent in salads.",
+      "nutritionalInfo": {
+        "calories": 16,
+        "protein": 0.7
+      }
+    }
+  ]
+}
